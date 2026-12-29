@@ -2,7 +2,7 @@
 
 **Open the page: https://yixial-1736.github.io/skull-thickness/**
 
-Upper-skull thickness of 120 people on their average skull, in 3D. Turn it, or draw an area, circle or square to read its size, average thickness and distribution.
+Upper-skull thickness of 120 people on their average skull, in 3D, with bregma and the main sutures marked at their typical position. Turn it, or draw an area, circle or square to read its size, average thickness and distribution.
 
 Only group-level maps are included. The 120 people are neurosurgical patients, not healthy volunteers. Not for clinical use.
 
