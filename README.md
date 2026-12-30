@@ -4,7 +4,7 @@
 
 Upper-skull thickness of 120 people on their average skull, in 3D, with bregma and the main sutures marked at their typical position. Turn it, or draw an area, circle or square to read its size, average thickness and distribution.
 
-The **Hand** map shows where the hand area of the brain sits under the skull (preliminary): the strongest 30% of finger-movement activity in 75 fMRI volunteers, placed on 90 of the 120 skulls. Colour is the share of the 75 whose area covers the point. Right hand on the left side, left hand on the right side.
+The **Hand** map shows where the hand area of the brain sits under the skull: the strongest 30% of finger-movement activity in 75 fMRI volunteers, placed on 93 of the 120 skulls. Colour is the share of the 75 whose area covers the point. Right hand on the left side, left hand on the right side.
 
 Only group-level maps are included. The 120 people are neurosurgical patients, not healthy volunteers. Not for clinical use.
 
